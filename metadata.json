@@ -1,0 +1,6 @@
+{
+  "name": "DREAM TELECOM — POS & Gestion Boutique",
+  "description": "Système complet de Point de Vente, Gestion de Stock par IMEI/Numéro de Série, Crédits, Garantie SAV et Caisse pour DREAM TELECOM, Ancien Troisième, Douala, Cameroun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
